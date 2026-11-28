@@ -1,16 +1,16 @@
 {
- "date": "2026-11-27",
- "sunrise": "07:47",
- "frames": 7,
+ "date": "2026-11-28",
+ "sunrise": "07:48",
+ "frames": 6,
  "times": [
   "07:10",
-  "07:26",
-  "07:41",
-  "08:01",
-  "08:21",
-  "08:41",
-  "09:01"
+  "07:35",
+  "08:06",
+  "08:36",
+  "09:06",
+  "09:36"
  ],
- "place": "Lake Michigan at Chicago",
- "source": "NOAA Great Lakes Environmental Research Laboratory, Chicago water intake crib camera (skyline view)"
+ "place": "Lake Michigan at South Haven",
+ "source": "NOAA Great Lakes Environmental Research Laboratory, South Haven lighthouse camera (South Beach view)",
+ "credit": "NOAA"
 }
